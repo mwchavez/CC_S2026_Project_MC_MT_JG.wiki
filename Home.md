@@ -18,8 +18,8 @@ CloudHoney is a GCP-based honeypot and security event monitoring platform that d
 | Member | Role |
 |--------|------|
 | Moses | Project Leader |
-| TBD | Developer |
-| TBD | Scribe |
+| Marissa Turner | Developer |
+| Juliana Garza | Scribe |
 
 ## GCP Services Used (10)
 
