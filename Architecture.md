@@ -100,6 +100,14 @@ To reinforce the least-privilege model, the service account **cannot**:
 This ensures the account is strictly limited to operational tasks.
 
 ---
+## Architecture Diagram
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/15d6cee8-8655-4bb6-ab14-1b4c16569c19" width="450"/>
+  <br>
+  <em>Figure: CloudHoney end-to-end architecture pipeline</em>
+</p>
+
 
 ## Security Design Summary
 
