@@ -83,10 +83,11 @@ This workflow mirrors how modern cloud-based security monitoring systems operate
 
 This Wiki provides a structured breakdown of the system:
 
-- **Architecture** — System design, data flow, and cloud components  
-- **Implementation Log** — Development progress and system evolution  
-- **Results** — System performance and analysis  
-- **Setup Guide** — Instructions for deployment and execution  
+- **Architecture** — System design, data flow, and cloud components
+- **Compliance Mapping** — Mapping of system design to financial security standards
+- **GCP Services Inventory** — Services used and their roles in the architecture  
+- **Implementation Log** — Development progress and system evolution   
+- **Setup Guide** — Instructions for deployment and execution 
 
 Additional technical details and supporting materials are available within the repository.
 
